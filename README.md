@@ -15,6 +15,7 @@ They're all the same.
 ## IMPORTANT: Brick Prevention & Recovery Tips
 ## 1: D2 Error:
 - **Explanation**: If you have a lock screen password (PIN) set on the device, Download Mode will be blocked and you won't be able to enter it when the device is bricked.
+  ![Example](https://github.com/mydaudat1/Samsung-Temp-Root-Guide/blob/main/image/d2.jpg)
 - **Solution**: Don't set a PIN.
 ## 2: Security Error:
 - **Explanation**: Temp root doesn't affect the bootloader, so if you flash anything that touches the bootloader, you'll get this error. Luckily, Knox won't be tripped.
