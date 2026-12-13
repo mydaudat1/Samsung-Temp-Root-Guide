@@ -19,12 +19,17 @@ They're all the same.
 - **Solution**: Don't set a PIN.
 ## 2: Security Error:
 - **Explanation**: Temp root doesn't affect the bootloader, so if you flash anything that touches the bootloader, you'll get this error. Luckily, Knox won't be tripped.
+  ![Example](https://github.com/mydaudat1/Samsung-Temp-Root-Guide/blob/main/image/security-error.jpg)
 - **Solution**: Flash the stock ROM.
 ## 3: Bootloop:
 - **Explanation**: The module you flashed is faulty, or the superuser just did something wrong.
+
+  /No image -_-/
 - **Solution**: Flash the stock ROM.
 ## 4: Data loss:
 - **Explanation**: Data stored locally on your device will be lost when it bricks.
+  
+  /No image -_-/
 - **Solution**: Back up before you do anything.
 ## Error severity ranking:
 |Rank|D2|Security Error|Bootloop|Data Lost|
