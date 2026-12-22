@@ -13,33 +13,34 @@ Temp root on devices running OneUI 8+ has been quite popular lately, and as some
 ## Root managers:
 They're all the same.
 ## IMPORTANT: Brick Prevention & Recovery Tips
-## 1: D2 Error:
+### 1: D2 Error:
 - **Explanation**: If you have a lock screen password (PIN) set on the device, Download Mode will be blocked and you won't be able to enter it when the device is bricked.
-  ![Example](https://github.com/mydaudat1/Samsung-Temp-Root-Guide/blob/main/image/d2.jpg)
+  ![D2 Error example](image/d2.jpg)
 - **Solution**: Don't set a PIN.
-## 2: Security Error:
+### 2: Security Error:
 - **Explanation**: Temp root doesn't affect the bootloader, so if you flash anything that touches the bootloader, you'll get this error. Luckily, Knox won't be tripped.
-  ![Example](https://github.com/mydaudat1/Samsung-Temp-Root-Guide/blob/main/image/security-error.jpg)
+  ![Security Error example](image/security-error.jpg)
 - **Solution**: Flash the stock ROM.
-## 3: Bootloop:
+### 3: Bootloop:
 - **Explanation**: The module you flashed is faulty, or the superuser just did something wrong.
 
   /No image -_-/
 - **Solution**: Flash the stock ROM.
-## 4: Data loss:
+### 4: Data loss:
 - **Explanation**: Data stored locally on your device will be lost when it bricks.
   
   /No image -_-/
 - **Solution**: Back up before you do anything.
-## Error severity ranking:
-|Rank|D2|Security Error|Bootloop|Data Lost|
-|:---:|:---:|:---:|:---:|:---:|
-|Extremely dangerous|✅️ (if bricked)||||
-|Dangerous||✅️|✅️|||
-|Normal|✅️||
-|Annoying||||✅️|
+### Error severity ranking:
+| Error | Severity | Note |
+|---|---|---|
+| D2 Error | Extremely dangerous if the device is bricked | Download Mode is blocked if a PIN is set |
+| D2 Error | Normal | — |
+| Security Error | Dangerous | Flash the stock ROM |
+| Bootloop | Dangerous | Flash the stock ROM |
+| Data loss | Annoying | Back up before you do anything |
 ## Unbrick guide
-## On Android:
+### On Android:
 **1: Preparation:**
 - A reliable USB cable that can transfer data.
 - An Android phone.
@@ -54,7 +55,7 @@ They're all the same.
 - **Step 4:** Do the same for the BL, CP, and CSC slots (Wi-Fi-only devices won't have a CP file; if there isn't one, skip the CP slot).
 - **Step 5:** Skip the USERDATA slot.
 - **Step 6:** Connect the USB cable to the device you're unbricking and start flashing (keep an eye on the device so it doesn't shut off by itself, which would cause the flash to fail).
-## On PC
+### On PC
 **1: Preparation:**
 - A reliable USB cable that can transfer data.
 - A Windows PC.
@@ -104,7 +105,7 @@ Once the Knox eFuse is blown (Knox trip), the **only** way to restore it is to *
 - FRP Remove (paid): [SamFW tool service](https://samfw.com/frp)
 ## Bonus
 If your device has a D2 Error, there are a few more options: (untested)
-## Fenrir:
+### Fenrir:
 **Fenrir** is an unbricking tool for Samsung technicians. You need a Samsung technician account to use it.
 
 **How to enter**:
@@ -123,5 +124,5 @@ Once the QR code appears:
 - **Step 5**: Move to the "Done" line and press the power button to confirm.
 
 ## Good luck!
-(Find images in /image)
+(More images are in [`/image`](image))
 
