@@ -3,7 +3,7 @@
 
 [Bản tiếng Việt](https://github.com/mydaudat1/Samsung-Temp-Root-Guide/blob/main/README-vi.md)
 
-Dạo gần đây temp root trên các máy chạy OneUI 8+ khá nổi, và với cương vị 1 đứa đã thử và đã brick - Tôi sẽ cho các bạn các tip.
+Dạo gần đây temp root trên các máy chạy OneUI 8+ khá nổi, và trên cương vị một người đã thử và đã brick — tôi sẽ chia sẻ với các bạn một vài tip.
 ## Lựa chọn app exploit:
 - **Root My Galaxy**: Cổ điển, tôn trọng nhưng hỗ trợ rất ít máy.
 - **Root My Galaxy Next**: Bản fork tốt nhất của RMG gốc. Có hỗ trợ thêm DirtyFlag và nhiều payload cho các máy. Đây có thể nói là repo active nhất nhóm. (root bằng
@@ -13,27 +13,30 @@ DirtyFlag có hỗ trợ KernelSU gốc). Tuy nhiên 1 số tính năng sẽ kh�
 ## Các root manager:
 Như nhau.
 ## QUAN TRỌNG: Cách phòng chống brick:
-## 1: D2 Error:
-- **Giải thích**: Nếu bạn để mật khẩu (PIN) trên máy thì Download Mode sẽ bị chặn và không thể vào được khi bị brick. 
+### 1: D2 Error:
+- **Giải thích**: Nếu bạn để mật khẩu (PIN) trên máy thì Download Mode sẽ bị chặn và không thể vào được khi bị brick.
+  ![Ví dụ D2 Error](image/d2.jpg)
 - **Giải pháp**: Không để PIN.
-## 2: Security Error:
+### 2: Security Error:
 - **Giải thích**: Vì temp root không gây ảnh hưởng đến bootloader nên khi bạn flash bất cứ thứ gì tác động đến bootloader máy bạn sẽ bị lỗi này. May mắn là bạn sẽ không bị Knox trip.
-- **Giải pháp**: Flash ROM stock
-## 3: Bootloop:
+  ![Ví dụ Security Error](image/security-error.jpg)
+- **Giải pháp**: Flash ROM stock.
+### 3: Bootloop:
 - **Giải thích**: Module bạn flash bị lỗi, superuser vừa làm gì đó lỗi.
 - **Giải pháp**: Flash ROM stock. 
-## 4: Mất data:
+### 4: Mất data:
 - **Giải thích**: Các data lưu cục bộ trên máy của bạn sẽ mất khi máy bị brick.
 - **Giải pháp**: Backup trước khi làm điều gì.
-## Xếp hạng các lỗi:
-|Hạng|D2|Security Error|Bootloop|Data Lost|
-|:---:|:---:|:---:|:---:|:---:|
-|Cực nguy hiểm|✅️ (nếu brick)||||
-|Nguy hiểm||✅️|✅️|||
-|Bình thường|✅️||
-|Khó chịu||||✅️|
+### Xếp hạng các lỗi:
+| Lỗi | Mức độ | Ghi chú |
+|---|---|---|
+| D2 Error | Cực nguy hiểm nếu máy đã brick | Không vào được Download Mode nếu còn PIN |
+| D2 Error | Bình thường | — |
+| Security Error | Nguy hiểm | Flash lại ROM stock |
+| Bootloop | Nguy hiểm | Flash lại ROM stock |
+| Mất data | Khó chịu | Backup trước khi làm |
 ## Hướng dẫn unbrick
-## Trên Android:
+### Trên Android:
 **1: Chuẩn bị:**
 - Một USB ổn định có thể truyền data.
 - Một điện thoại Android.
@@ -48,7 +51,7 @@ Như nhau.
 - **Bước 4:** Ở ô BL, CP, CSC cũng tương tự (các máy Wi-fi only sẽ không có CP, nếu  không có thì bỏ ô CP đó)
 - **Bước 5**: Ô USERDATA bỏ.
 - **Bước 6**: Cắm USB vào máy cần unbrick và tiến hành flash (nên theo dõi máy để tránh máy tự tắt và khiến quá trình flash lỗi).
-## Trên PC
+### Trên PC
 **1: Chuẩn bị:**
 - Một USB ổn định có thể truyền data.
 - Một PC Windows.
@@ -98,13 +101,13 @@ Khi bị chập eFuse Knox (Knox trip), cách duy nhất để lấy lại là *
 - FRP Remove (paid): [SamFW tool service](https://samfw.com/frp)
 ## Bonus
 Nếu máy bị D2 Error, bạn sẽ có thêm vài cách nữa: (chưa test)
-## Fenrir:
+### Fenrir:
 **Fenrir** là 1 công cụ unbrick dành cho kỹ thuật viên Samsung. Bạn cần có tài khoản kỹ thuật viên Samsung để dùng nó.
 
 **Cách vào**:
 
 Ở màn hình D2:
-- **Giữ xuyên xuốt**: nút nguồn
+- **Giữ xuyên suốt**: nút nguồn
 - **Bước 1**: 8 lần bấm tăng âm lượng.
 - **Bước 2**: 5 lần giảm âm lượng.
 - **Bước 3**: 9 lần tăng âm lượng.
@@ -117,4 +120,4 @@ Khi mã QR đã hiện:
 - **Bước 5**: Di chuyển lên dòng "Done" và bấm nút nguồn để xác nhận.
 
 ## Chúc bạn suôn sẻ!
-(Tìm ảnh trong /image)
+(Thêm ảnh trong [`/image`](image))
